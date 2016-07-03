@@ -1,0 +1,1 @@
+* [Roadmap of JSensors](https://github.com/profesorfalken/jSensors/wiki/_Roadmap)
